@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+checkpoints/*
+datasets/*
+annotations/*
+**/outputs/*
+!**/outputs/.gitkeep
+validation/initialization/*/
+.DS_Store
+
+# Preserve empty input folders in a fresh clone.
+!checkpoints/.gitkeep
+!datasets/.gitkeep
+!annotations/.gitkeep
+*.pyc
